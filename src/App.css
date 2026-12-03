@@ -1998,28 +1998,28 @@ textarea.form-control {
   box-shadow: none;
 }
 
-/* Featured Apps Dual Grid */
+/* Featured Apps Grid (Clean Compact Cards) */
 .apps-showcase-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
-  gap: 36px;
-  margin-top: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 24px;
+  margin-top: 12px;
 }
 
 .app-showcase-card {
   background: rgba(18, 10, 30, 0.85);
   border: 1px solid var(--border-glass);
-  border-radius: 32px;
-  padding: 40px;
+  border-radius: 24px;
+  padding: 26px;
   display: flex;
   flex-direction: column;
   position: relative;
   overflow: hidden;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .app-showcase-card:hover {
-  transform: translateY(-8px);
+  transform: translateY(-5px);
 }
 
 .app-card-tictactoe {
@@ -2044,9 +2044,9 @@ textarea.form-control {
 
 .app-card-header {
   display: flex;
-  align-items: flex-start;
-  gap: 20px;
-  margin-bottom: 24px;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
 }
 
 .app-card-icon-wrap {
@@ -2055,9 +2055,9 @@ textarea.form-control {
 }
 
 .app-card-icon-img {
-  width: 88px;
-  height: 88px;
-  border-radius: 22px;
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
   object-fit: cover;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -2070,19 +2070,25 @@ textarea.form-control {
 
 .app-card-badge {
   display: inline-block;
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  padding: 4px 12px;
+  padding: 3px 10px;
   border-radius: 9999px;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .badge-purple {
   background: rgba(168, 85, 247, 0.2);
   color: #e9d5ff;
   border: 1px solid rgba(168, 85, 247, 0.4);
+}
+
+.badge-coming-soon {
+  background: rgba(255, 140, 0, 0.16);
+  color: #ffd180;
+  border: 1px solid rgba(255, 140, 0, 0.45);
 }
 
 .badge-blue {
@@ -2092,24 +2098,24 @@ textarea.form-control {
 }
 
 .app-card-title {
-  font-size: 1.65rem;
+  font-size: 1.32rem;
   font-weight: 900;
   color: #fff;
   line-height: 1.25;
-  margin-bottom: 6px;
+  margin-bottom: 3px;
 }
 
 .app-card-category {
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   color: var(--text-dim);
   font-weight: 600;
 }
 
 .app-card-desc {
   color: var(--text-muted);
-  font-size: 0.98rem;
-  line-height: 1.6;
-  margin-bottom: 24px;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  margin-bottom: 20px;
 }
 
 .app-card-highlights {
@@ -2137,7 +2143,7 @@ textarea.form-control {
 .app-card-actions {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   margin-top: auto;
   flex-wrap: wrap;
 }
@@ -2145,13 +2151,15 @@ textarea.form-control {
 .playstore-btn {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
   color: #fff;
-  padding: 13px 24px;
-  border-radius: 14px;
+  font-family: var(--font-heading);
+  border: 1px solid rgba(233, 213, 255, 0.25);
+  padding: 11px 18px;
+  border-radius: 12px;
   font-weight: 800;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   text-decoration: none;
   transition: all 0.25s ease;
   box-shadow: none;
@@ -2175,14 +2183,15 @@ textarea.form-control {
 .app-details-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.15);
   color: #fff;
-  padding: 12px 20px;
-  border-radius: 14px;
+  padding: 11px 16px;
+  border-radius: 12px;
   font-weight: 700;
-  font-size: 0.9rem;
+  font-size: 0.86rem;
+  text-decoration: none;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -2407,6 +2416,7 @@ button,
 .btn-secondary,
 .playstore-btn,
 .app-details-btn,
+.app-card-policy-btn,
 .gmail-compose-btn,
 .mailto-compose-btn,
 .copy-email-btn,
@@ -2423,6 +2433,7 @@ button:hover,
 .btn-secondary:hover,
 .playstore-btn:hover,
 .app-details-btn:hover,
+.app-card-policy-btn:hover,
 .gmail-compose-btn:hover,
 .mailto-compose-btn:hover,
 .copy-email-btn:hover,
@@ -2432,4 +2443,480 @@ button:hover,
 .nav-store-btn:hover {
   box-shadow: none !important;
   text-shadow: none !important;
+}
+
+
+/* ==========================================================
+   STUDIO SHOWCASE RESPONSIVE LAYOUT (Mobile & Tablet)
+   ========================================================== */
+
+.studio-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.studio-nav-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.studio-nav-link:hover {
+  color: #fff;
+}
+
+.studio-nav-profile-btn {
+  padding: 9px 20px;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
+.nav-profile-short {
+  display: none;
+}
+
+.studio-hero {
+  padding-top: 112px;
+  padding-bottom: 28px;
+  text-align: center;
+}
+
+.studio-hero .studio-title {
+  font-size: clamp(1.85rem, 5.5vw, 2.8rem);
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.studio-hero .studio-subtitle {
+  max-width: 620px;
+  margin: 0 auto 24px auto;
+  font-size: clamp(0.95rem, 2.4vw, 1.05rem);
+  color: var(--text-muted);
+}
+
+.studio-hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.studio-hero-primary-btn {
+  padding: 12px 28px;
+  font-size: 0.95rem;
+}
+
+.studio-hero-secondary-btn {
+  padding: 12px 24px;
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.studio-apps-section {
+  padding-top: 20px;
+  padding-bottom: 60px;
+}
+
+.studio-section-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.studio-section-eyebrow {
+  color: var(--color-x-purple);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+}
+
+.studio-section-header h2 {
+  font-size: clamp(1.55rem, 4.5vw, 2.2rem);
+  margin-top: 6px;
+}
+
+.studio-section-header p {
+  color: var(--text-muted);
+  font-size: clamp(0.92rem, 2.2vw, 1rem);
+  max-width: 560px;
+  margin: 8px auto 0 auto;
+}
+
+.app-card-primary-btn,
+.app-card-policy-btn {
+  flex: 1 1 160px;
+  justify-content: center;
+  padding: 11px 18px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.app-card-policy-btn svg {
+  color: var(--color-x-purple);
+  flex-shrink: 0;
+}
+
+.studio-support-section {
+  padding-top: 10px;
+  padding-bottom: 70px;
+}
+
+.support-card-box {
+  padding: 42px 36px;
+  border-radius: 28px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(28, 16, 48, 0.75) 0%, rgba(13, 7, 24, 0.9) 100%);
+  border-color: rgba(168, 85, 247, 0.28);
+  position: relative;
+  overflow: hidden;
+}
+
+.support-card-glow {
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 240px;
+  height: 120px;
+  background: rgba(168, 85, 247, 0.2);
+  filter: blur(50px);
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+.support-card-title {
+  font-size: clamp(1.4rem, 3.8vw, 1.9rem);
+  font-weight: 800;
+  color: #fff;
+  margin: 0 0 10px 0;
+  letter-spacing: -0.02em;
+}
+
+.support-card-desc {
+  color: var(--text-muted);
+  font-size: clamp(0.9rem, 2.2vw, 0.98rem);
+  max-width: 480px;
+  margin: 0 auto 28px auto;
+  line-height: 1.6;
+}
+
+.support-email-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: rgba(10, 5, 20, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+  padding: 8px 12px 8px 22px;
+  margin-bottom: 26px;
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+
+.support-email-text {
+  color: #fff;
+  font-size: 0.96rem;
+  letter-spacing: 0.02em;
+  overflow-wrap: anywhere;
+}
+
+.support-copy-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+  color: #fff;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.support-copy-btn.copied {
+  background: rgba(34, 197, 94, 0.2);
+  border-color: #22c55e;
+  color: #22c55e;
+}
+
+.support-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.support-gmail-btn {
+  padding: 12px 26px;
+  font-size: 0.92rem;
+}
+
+.support-mail-btn {
+  padding: 12px 24px;
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  font-size: 0.92rem;
+}
+
+.studio-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 24px 0;
+  font-size: 0.86rem;
+  color: var(--text-dim);
+}
+
+.studio-footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.studio-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.studio-footer-link {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 0;
+  }
+
+  .studio-hero {
+    padding-top: 102px;
+    padding-bottom: 28px;
+  }
+
+  .studio-apps-section {
+    padding-top: 12px;
+    padding-bottom: 44px;
+  }
+
+  .apps-showcase-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .app-showcase-card {
+    padding: 26px 20px;
+    border-radius: 24px;
+  }
+
+  .app-card-header {
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+
+  .app-card-icon-img {
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+  }
+
+  .app-card-title {
+    font-size: 1.38rem;
+  }
+
+  .app-card-highlights {
+    margin-bottom: 24px;
+    gap: 10px;
+  }
+
+  .studio-support-section {
+    padding-bottom: 48px;
+  }
+
+  .support-card-box {
+    padding: 30px 20px;
+    border-radius: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .studio-nav-link {
+    display: none;
+  }
+
+  .studio-nav-actions {
+    gap: 10px;
+  }
+
+  .nav-brand {
+    gap: 10px;
+    font-size: 1.08rem;
+  }
+
+  .studio-nav-profile-btn {
+    padding: 8px 14px;
+    font-size: 0.8rem;
+  }
+
+  .nav-profile-full {
+    display: none;
+  }
+
+  .nav-profile-short {
+    display: inline;
+  }
+
+  .studio-footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .studio-badge {
+    font-size: 0.72rem;
+    padding: 6px 14px;
+    margin-bottom: 14px;
+  }
+
+  .studio-hero-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .studio-hero-primary-btn,
+  .studio-hero-secondary-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .app-showcase-card {
+    padding: 22px 16px;
+    border-radius: 22px;
+  }
+
+  .app-card-header {
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+
+  .app-card-icon-img {
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+  }
+
+  .app-card-badge {
+    font-size: 0.68rem;
+    padding: 3px 10px;
+    margin-bottom: 6px;
+  }
+
+  .app-card-title {
+    font-size: 1.22rem;
+  }
+
+  .app-card-category {
+    font-size: 0.8rem;
+  }
+
+  .app-card-desc {
+    font-size: 0.92rem;
+    margin-bottom: 18px;
+  }
+
+  .app-card-highlights li {
+    font-size: 0.875rem;
+    gap: 10px;
+  }
+
+  .app-card-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .app-card-primary-btn,
+  .app-card-policy-btn {
+    width: 100%;
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  .support-card-box {
+    padding: 26px 16px;
+    border-radius: 22px;
+  }
+
+  .support-card-desc {
+    margin-bottom: 20px;
+  }
+
+  .support-email-pill {
+    padding: 10px 14px;
+    border-radius: 18px;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .support-email-text {
+    font-size: 0.88rem;
+  }
+
+  .support-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .support-gmail-btn,
+  .support-mail-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Flex/Grid overflow guards for narrow mobile screens */
+.app-showcase-card,
+.app-card-meta,
+.app-card-highlights li > div,
+.support-card-box,
+.nav-brand {
+  min-width: 0;
+}
+
+.app-card-title,
+.app-card-desc,
+.app-card-highlights li {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 380px) {
+  .nav-brand {
+    gap: 8px;
+    font-size: 0.98rem;
+  }
+
+  .nav-brand svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .brand-sub {
+    font-size: 0.58rem;
+  }
+
+  .studio-nav-profile-btn {
+    gap: 6px;
+    padding: 7px 12px;
+    font-size: 0.76rem;
+  }
 }

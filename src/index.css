@@ -38,6 +38,7 @@ html {
   font-family: var(--font-body);
   background-color: var(--bg-dark);
   color: var(--text-main);
+  overflow-x: hidden;
 }
 
 body {
@@ -270,14 +271,26 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Responsive adjustments */
 @media (max-width: 768px) {
+  .container {
+    padding: 0 18px;
+  }
   .section {
-    padding: 60px 0;
+    padding: 50px 0;
   }
   .section-title h2 {
-    font-size: 2rem;
+    font-size: 1.75rem;
+  }
+  .section-title p {
+    font-size: 0.96rem;
   }
   .btn-primary, .btn-secondary {
     padding: 12px 22px;
     font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 14px;
   }
 }
